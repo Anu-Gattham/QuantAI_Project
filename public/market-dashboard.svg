@@ -1,0 +1,109 @@
+<svg width="1200" height="600" viewBox="0 0 1200 600" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="dashboardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1e293b;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1f3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d3561;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="600" fill="url(#dashboardBg)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1200" height="80" fill="url(#cardBg)" opacity="0.8"/>
+  <text x="30" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#00d4ff">QuantAI Market Dashboard</text>
+  <text x="30" y="60" font-family="Arial, sans-serif" font-size="14" fill="#a0a0a0">Real-time market analysis and trading signals</text>
+  <text x="1000" y="50" font-family="Arial, sans-serif" font-size="16" fill="#4caf50">🟢 Market Open</text>
+
+  <!-- Main indices cards -->
+  <g transform="translate(30, 100)">
+    <!-- S&P 500 Card -->
+    <rect x="0" y="0" width="250" height="150" fill="url(#cardBg)" rx="10" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+    <text x="20" y="30" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#00d4ff">S&P 500</text>
+    <text x="20" y="50" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">^GSPC</text>
+    <text x="20" y="80" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#e0e0e0">5,089.21</text>
+    <text x="20" y="105" font-family="Arial, sans-serif" font-size="16" fill="#4caf50">+156.45 (+3.17%)</text>
+    <text x="20" y="130" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">Volume: 2.3B</text>
+
+    <!-- Mini chart -->
+    <path d="M180,120 L190,110 L200,115 L210,105 L220,110 L230,100 L240,105"
+          stroke="#00d4ff" stroke-width="2" fill="none"/>
+  </g>
+
+  <g transform="translate(320, 100)">
+    <!-- Dow Jones Card -->
+    <rect x="0" y="0" width="250" height="150" fill="url(#cardBg)" rx="10" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+    <text x="20" y="30" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#00d4ff">Dow Jones</text>
+    <text x="20" y="50" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">^DJI</text>
+    <text x="20" y="80" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#e0e0e0">41,012.84</text>
+    <text x="20" y="105" font-family="Arial, sans-serif" font-size="16" fill="#4caf50">+285.32 (+0.70%)</text>
+    <text x="20" y="130" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">Volume: 156M</text>
+
+    <!-- Mini chart -->
+    <path d="M180,120 L190,115 L200,120 L210,110 L220,115 L230,105 L240,110"
+          stroke="#00d4ff" stroke-width="2" fill="none"/>
+  </g>
+
+  <g transform="translate(610, 100)">
+    <!-- Nasdaq Card -->
+    <rect x="0" y="0" width="250" height="150" fill="url(#cardBg)" rx="10" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+    <text x="20" y="30" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#00d4ff">Nasdaq-100</text>
+    <text x="20" y="50" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">^NDX</text>
+    <text x="20" y="80" font-family="Arial, sans-serif" font-size="28" font-weight="bold" fill="#e0e0e0">21,432.55</text>
+    <text x="20" y="105" font-family="Arial, sans-serif" font-size="16" fill="#4caf50">+856.21 (+4.16%)</text>
+    <text x="20" y="130" font-family="Arial, sans-serif" font-size="12" fill="#6b7280">Volume: 890M</text>
+
+    <!-- Mini chart -->
+    <path d="M180,130 L190,120 L200,125 L210,115 L220,120 L230,110 L240,115"
+          stroke="#00d4ff" stroke-width="2" fill="none"/>
+  </g>
+
+  <!-- Trading signals section -->
+  <g transform="translate(30, 300)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00d4ff">AI Trading Signals</text>
+
+    <!-- Buy Signal -->
+    <rect x="0" y="20" width="350" height="80" fill="url(#cardBg)" rx="8" stroke="#4caf50" stroke-width="1" opacity="0.9"/>
+    <circle cx="25" cy="60" r="8" fill="#4caf50"/>
+    <text x="45" y="50" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#4caf50">BUY AAPL</text>
+    <text x="45" y="70" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Confidence: 87% | Target: $195.00</text>
+
+    <!-- Sell Signal -->
+    <rect x="380" y="20" width="350" height="80" fill="url(#cardBg)" rx="8" stroke="#f44336" stroke-width="1" opacity="0.9"/>
+    <circle cx="405" cy="60" r="8" fill="#f44336"/>
+    <text x="425" y="50" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#f44336">SELL TSLA</text>
+    <text x="425" y="70" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Confidence: 72% | Target: $220.00</text>
+  </g>
+
+  <!-- Market news -->
+  <g transform="translate(30, 420)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00d4ff">Market News</text>
+
+    <rect x="0" y="20" width="730" height="120" fill="url(#cardBg)" rx="8" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+    <text x="20" y="45" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#e0e0e0">Fed Signals Potential Pause in Rate Hikes</text>
+    <text x="20" y="65" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Federal Reserve officials indicate cooling inflation may lead to a pause in interest rate increases, boosting market sentiment.</text>
+    <text x="20" y="85" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">2 hours ago • Source: Bloomberg</text>
+
+    <text x="20" y="110" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#e0e0e0">Apple Reports Strong Q1 Earnings</text>
+    <text x="20" y="130" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Apple exceeded expectations with robust iPhone sales and services growth, driving shares higher.</text>
+    <text x="20" y="150" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">3 hours ago • Source: Reuters</text>
+  </g>
+
+  <!-- Performance metrics -->
+  <g transform="translate(800, 100)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00d4ff">Performance Metrics</text>
+
+    <rect x="0" y="20" width="320" height="200" fill="url(#cardBg)" rx="8" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+    <text x="20" y="50" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">Model Accuracy: <tspan fill="#4caf50">87.5%</tspan></text>
+    <text x="20" y="75" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">RMSE: <tspan fill="#00d4ff">2.45</tspan></text>
+    <text x="20" y="100" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">MAPE: <tspan fill="#00d4ff">1.32%</tspan></text>
+    <text x="20" y="125" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">R² Score: <tspan fill="#4caf50">0.892</tspan></text>
+    <text x="20" y="150" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">Win Rate: <tspan fill="#4caf50">78.3%</tspan></text>
+    <text x="20" y="175" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">Total Trades: <tspan fill="#00d4ff">1,247</tspan></text>
+    <text x="20" y="200" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">Profit Factor: <tspan fill="#4caf50">1.67</tspan></text>
+  </g>
+</svg>

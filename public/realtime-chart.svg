@@ -1,0 +1,76 @@
+<svg width="800" height="400" viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1f3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#0a0e27;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="lineGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00d4ff;stop-opacity:1" />
+      <stop offset="50%" style="stop-color:#0099ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00d4ff;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="400" fill="url(#bgGradient)"/>
+
+  <!-- Grid lines -->
+  <g stroke="#334155" stroke-width="0.5" opacity="0.3">
+    <!-- Horizontal grid -->
+    <line x1="0" y1="50" x2="800" y2="50"/>
+    <line x1="0" y1="100" x2="800" y2="100"/>
+    <line x1="0" y1="150" x2="800" y2="150"/>
+    <line x1="0" y1="200" x2="800" y2="200"/>
+    <line x1="0" y1="250" x2="800" y2="250"/>
+    <line x1="0" y1="300" x2="800" y2="300"/>
+    <line x1="0" y1="350" x2="800" y2="350"/>
+
+    <!-- Vertical grid -->
+    <line x1="100" y1="0" x2="100" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="400"/>
+    <line x1="300" y1="0" x2="300" y2="400"/>
+    <line x1="400" y1="0" x2="400" y2="400"/>
+    <line x1="500" y1="0" x2="500" y2="400"/>
+    <line x1="600" y1="0" x2="600" y2="400"/>
+    <line x1="700" y1="0" x2="700" y2="400"/>
+  </g>
+
+  <!-- Price line -->
+  <path d="M0,350 L50,320 L100,340 L150,300 L200,280 L250,310 L300,270 L350,290 L400,250 L450,270 L500,230 L550,250 L600,210 L650,230 L700,190 L750,210 L800,180"
+        stroke="url(#lineGradient)" stroke-width="3" fill="none" opacity="0.8"/>
+
+  <!-- Volume bars -->
+  <g fill="#00d4ff" opacity="0.6">
+    <rect x="25" y="360" width="8" height="20"/>
+    <rect x="75" y="355" width="8" height="25"/>
+    <rect x="125" y="350" width="8" height="30"/>
+    <rect x="175" y="365" width="8" height="15"/>
+    <rect x="225" y="355" width="8" height="25"/>
+    <rect x="275" y="370" width="8" height="10"/>
+    <rect x="325" y="360" width="8" height="20"/>
+    <rect x="375" y="365" width="8" height="15"/>
+    <rect x="425" y="355" width="8" height="25"/>
+    <rect x="475" y="370" width="8" height="10"/>
+    <rect x="525" y="360" width="8" height="20"/>
+    <rect x="575" y="355" width="8" height="25"/>
+    <rect x="625" y="365" width="8" height="15"/>
+    <rect x="675" y="360" width="8" height="20"/>
+    <rect x="725" y="355" width="8" height="25"/>
+    <rect x="775" y="365" width="8" height="15"/>
+  </g>
+
+  <!-- Labels -->
+  <text x="20" y="30" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#00d4ff">S&P 500 Real-Time Chart</text>
+  <text x="20" y="55" font-family="Arial, sans-serif" font-size="14" fill="#a0a0a0">Live market data updated every minute</text>
+
+  <!-- Price indicators -->
+  <circle cx="800" cy="180" r="4" fill="#00d4ff"/>
+  <text x="650" y="175" font-family="Arial, sans-serif" font-size="12" fill="#00d4ff">5,089.21</text>
+
+  <!-- Time labels -->
+  <text x="10" y="390" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">9:30</text>
+  <text x="190" y="390" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">10:30</text>
+  <text x="390" y="390" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">11:30</text>
+  <text x="590" y="390" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">12:30</text>
+  <text x="790" y="390" font-family="Arial, sans-serif" font-size="10" fill="#6b7280">1:30</text>
+</svg>

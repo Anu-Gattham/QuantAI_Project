@@ -1,0 +1,149 @@
+<svg width="1000" height="700" viewBox="0 0 1000 700" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="tradingBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0e27;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#1a1f3a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1f3a;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2d3561;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="buyGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#4caf50;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#66bb6a;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="sellGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#f44336;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#ef5350;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1000" height="700" fill="url(#tradingBg)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1000" height="60" fill="url(#panelBg)" opacity="0.9"/>
+  <text x="20" y="25" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00d4ff">QuantAI Trading Terminal</text>
+  <text x="20" y="45" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Advanced algorithmic trading with AI-powered signals</text>
+  <text x="800" y="35" font-family="Arial, sans-serif" font-size="14" fill="#4caf50">🟢 Connected</text>
+
+  <!-- Main chart area -->
+  <rect x="20" y="80" width="650" height="400" fill="url(#panelBg)" rx="8" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+
+  <!-- Chart title -->
+  <text x="40" y="110" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#00d4ff">AAPL - Apple Inc.</text>
+  <text x="40" y="130" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Real-time price: $185.42 | Change: +2.45 (+1.34%)</text>
+
+  <!-- Simplified candlestick chart -->
+  <g transform="translate(40, 150)">
+    <!-- Grid -->
+    <g stroke="#334155" stroke-width="0.5" opacity="0.3">
+      <line x1="0" y1="0" x2="600" y2="0"/>
+      <line x1="0" y1="50" x2="600" y2="50"/>
+      <line x1="0" y1="100" x2="600" y2="100"/>
+      <line x1="0" y1="150" x2="600" y2="150"/>
+      <line x1="0" y1="200" x2="600" y2="200"/>
+      <line x1="0" y1="250" x2="600" y2="250"/>
+    </g>
+
+    <!-- Candlesticks (simplified) -->
+    <g stroke="#00d4ff" stroke-width="1">
+      <!-- Candle 1 -->
+      <line x1="50" y1="180" x2="50" y2="200"/>
+      <rect x="45" y="185" width="10" height="10" fill="#4caf50" opacity="0.8"/>
+
+      <!-- Candle 2 -->
+      <line x1="80" y1="175" x2="80" y2="195"/>
+      <rect x="75" y="180" width="10" height="10" fill="#4caf50" opacity="0.8"/>
+
+      <!-- Candle 3 -->
+      <line x1="110" y1="170" x2="110" y2="190"/>
+      <rect x="105" y="175" width="10" height="10" fill="#f44336" opacity="0.8"/>
+
+      <!-- Candle 4 -->
+      <line x1="140" y1="165" x2="140" y2="185"/>
+      <rect x="135" y="170" width="10" height="10" fill="#4caf50" opacity="0.8"/>
+
+      <!-- Candle 5 -->
+      <line x1="170" y1="160" x2="170" y2="180"/>
+      <rect x="165" y="165" width="10" height="10" fill="#4caf50" opacity="0.8"/>
+    </g>
+
+    <!-- Moving average lines -->
+    <path d="M20,190 L50,185 L80,180 L110,175 L140,170 L170,165 L200,160"
+          stroke="#ff9800" stroke-width="2" fill="none" opacity="0.7"/>
+    <path d="M20,195 L50,190 L80,188 L110,185 L140,182 L170,178 L200,175"
+          stroke="#2196f3" stroke-width="2" fill="none" opacity="0.7"/>
+  </g>
+
+  <!-- Technical indicators panel -->
+  <rect x="20" y="500" width="650" height="150" fill="url(#panelBg)" rx="8" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+  <text x="40" y="525" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#00d4ff">Technical Indicators</text>
+
+  <g transform="translate(40, 535)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">RSI (14): <tspan fill="#4caf50">62.5</tspan> - Neutral</text>
+    <text x="0" y="20" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">MACD: <tspan fill="#4caf50">+2.34</tspan> - Bullish</text>
+    <text x="0" y="40" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">Stochastic: <tspan fill="#ff9800">58.2</tspan> - Overbought</text>
+    <text x="0" y="60" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">CCI: <tspan fill="#4caf50">85.3</tspan> - Strong</text>
+    <text x="200" y="0" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">MA(5): <tspan fill="#00d4ff">$183.21</tspan></text>
+    <text x="200" y="20" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">MA(20): <tspan fill="#00d4ff">$181.54</tspan></text>
+    <text x="200" y="40" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">Support: <tspan fill="#4caf50">$182.00</tspan></text>
+    <text x="200" y="60" font-family="Arial, sans-serif" font-size="12" fill="#e0e0e0">Resistance: <tspan fill="#f44336">$190.00</tspan></text>
+  </g>
+
+  <!-- Trading panel -->
+  <rect x="690" y="80" width="290" height="570" fill="url(#panelBg)" rx="8" stroke="#00d4ff" stroke-width="1" opacity="0.9"/>
+  <text x="710" y="110" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#00d4ff">Trading Panel</text>
+
+  <!-- Account info -->
+  <rect x="710" y="120" width="250" height="80" fill="rgba(0, 212, 255, 0.1)" rx="6"/>
+  <text x="720" y="140" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Account Balance</text>
+  <text x="720" y="160" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#00d4ff">$125,430.67</text>
+  <text x="720" y="180" font-family="Arial, sans-serif" font-size="12" fill="#4caf50">+$2,145.23 (+1.74%)</text>
+
+  <!-- Order form -->
+  <text x="710" y="220" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#e0e0e0">Place Order</text>
+
+  <g transform="translate(710, 230)">
+    <!-- Quantity input -->
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Quantity</text>
+    <rect x="0" y="10" width="100" height="30" fill="rgba(10, 14, 39, 0.6)" rx="4" stroke="#00d4ff" stroke-width="1"/>
+    <text x="10" y="30" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">100</text>
+
+    <!-- Price input -->
+    <text x="120" y="0" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Price</text>
+    <rect x="120" y="10" width="100" height="30" fill="rgba(10, 14, 39, 0.6)" rx="4" stroke="#00d4ff" stroke-width="1"/>
+    <text x="130" y="30" font-family="Arial, sans-serif" font-size="14" fill="#e0e0e0">185.42</text>
+  </g>
+
+  <!-- Buy/Sell buttons -->
+  <rect x="710" y="290" width="115" height="50" fill="url(#buyGradient)" rx="6" stroke="#4caf50" stroke-width="1"/>
+  <text x="745" y="320" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">BUY</text>
+
+  <rect x="845" y="290" width="115" height="50" fill="url(#sellGradient)" rx="6" stroke="#f44336" stroke-width="1"/>
+  <text x="880" y="320" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="white" text-anchor="middle">SELL</text>
+
+  <!-- AI Signal -->
+  <rect x="710" y="360" width="250" height="80" fill="rgba(76, 175, 80, 0.1)" rx="6" stroke="#4caf50" stroke-width="1"/>
+  <text x="720" y="380" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#4caf50">🧠 AI Signal: BUY</text>
+  <text x="720" y="400" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Confidence: 87%</text>
+  <text x="720" y="420" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Target Price: $195.00</text>
+  <text x="720" y="435" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Stop Loss: $178.50</text>
+
+  <!-- Recent orders -->
+  <text x="710" y="470" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#e0e0e0">Recent Orders</text>
+
+  <g transform="translate(710, 480)">
+    <text x="0" y="0" font-family="Arial, sans-serif" font-size="11" fill="#4caf50">BUY 50 AAPL @ $183.50</text>
+    <text x="0" y="15" font-family="Arial, sans-serif" font-size="11" fill="#f44336">SELL 25 TSLA @ $235.20</text>
+    <text x="0" y="30" font-family="Arial, sans-serif" font-size="11" fill="#4caf50">BUY 30 NVDA @ $875.00</text>
+    <text x="0" y="45" font-family="Arial, sans-serif" font-size="11" fill="#a0a0a0">2 minutes ago</text>
+  </g>
+
+  <!-- Risk management -->
+  <rect x="710" y="550" width="250" height="80" fill="rgba(255, 152, 0, 0.1)" rx="6" stroke="#ff9800" stroke-width="1"/>
+  <text x="720" y="570" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#ff9800">⚠️ Risk Management</text>
+  <text x="720" y="590" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Position Size: 2% of capital</text>
+  <text x="720" y="605" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Max Loss: $2,500</text>
+  <text x="720" y="620" font-family="Arial, sans-serif" font-size="12" fill="#a0a0a0">Win Rate: 78.3%</text>
+</svg>
